@@ -1,0 +1,241 @@
+/* Judul halaman */
+.page-title {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Section title siswa */
+.section-title {
+  font-weight: 600;
+  color: #34495e;
+}
+
+/* Loading */
+.loading-wrapper {
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* Dashboard card admin */
+.dashboard-card {
+  border-radius: 14px;
+  border: 1px solid #e3e6f0;
+  background: #ffffff;
+  transition: 0.2s;
+}
+
+.dashboard-card:hover {
+  background: #f8f9fc;
+}
+
+.card-title {
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.card-number {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Table siswa */
+.custom-card {
+  border: 1px solid #e3e6f0;
+  border-radius: 12px;
+}
+
+.custom-table thead th {
+  background: #f8f9fc;
+  font-weight: 600;
+  color: #4e5d6c;
+}
+
+.custom-table tbody tr:hover {
+  background: #eef3ff;
+}
+
+/* Empty state */
+.empty-state {
+  padding: 25px 0;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* Foto buku */
+.book-cover {
+  width: 55px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Badge status */
+.status-badge {
+  padding: 5px 12px;
+  font-size: 0.85rem;
+  border-radius: 20px;
+  color: white;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+/* Warna status */
+.status-approved {
+  background-color: #16a34a; /* hijau */
+}
+
+.status-pending {
+  background-color: #f59e0b; /* kuning */
+}
+
+.status-returned {
+  background-color: #3b82f6; /* biru */
+}
+
+.status-late {
+  background-color: #dc2626; /* merah */
+}
+
+/* Rapiin tabel */
+.custom-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+}
+
+.custom-table td {
+  vertical-align: middle;
+}
+
+/* Card */
+.custom-card {
+  border-radius: 12px;
+  padding: 10px;
+}
+
+/* Section title */
+.section-title {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Kartu dashboard */
+.dashboard-card {
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 10px 0;
+}
+
+.card-number {
+  font-weight: 700;
+  font-size: 32px;
+  color: #1e3a8a;
+}
+
+/* Tabel */
+.custom-table th {
+  background: #f3f4f6;
+  border-bottom: 2px solid #e5e7eb;
+  font-weight: 600;
+  color: #374151;
+  padding: 12px;
+}
+
+.custom-table td {
+  padding: 14px;
+}
+
+/* Cover buku */
+.book-cover {
+  width: 55px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Status */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-pending { background: #fef3c7; color: #92400e; }
+.status-approved { background: #dbeafe; color: #1e40af; }
+.status-returned { background: #dcfce7; color: #166534; }
+.status-rejected { background: #fee2e2; color: #991b1b; }
+.status-terlambat { background: #fee2e2; color: #991b1b; }
+
+/* Section title */
+.section-title {
+  font-weight: 700;
+  color: #1d4ed8;
+}
+
+
+/* ===============================
+   RESPONSIVE DASHBOARD — MOBILE
+================================ */
+
+/* Kartu ringkasan 3 kolom → 1 kolom */
+@media (max-width: 768px) {
+  .dashboard-card {
+    padding: 18px !important;
+    border-radius: 14px;
+  }
+
+  .dashboard-card h2 {
+    font-size: 26px !important;
+  }
+}
+
+/* ===============================
+   RESPONSIVE TABLE → CARD VIEW
+================================ */
+
+@media (max-width: 768px) {
+  .custom-table thead {
+    display: none !important;
+  }
+
+  .custom-table tbody tr {
+    display: block;
+    background: #fff;
+    border: 1px solid #dedede;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 14px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+  }
+
+  .custom-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 4px;
+    border: none !important;
+  }
+
+  .custom-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #444;
+    text-transform: capitalize;
+  }
+
+  /* Foto buku */
+  .book-cover {
+    width: 65px !important;
+    height: 90px !important;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  /* Status badge */
+  .status-badge {
+    padding: 6px 10px;
+    border-radius: 6px;
+  }
+}

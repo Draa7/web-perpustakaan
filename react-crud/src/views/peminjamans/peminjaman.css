@@ -1,0 +1,379 @@
+/* Judul halaman */
+.page-title {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Card utama */
+.custom-card {
+  border-radius: 12px;
+  border: 1px solid #e3e6f0;
+}
+
+/* Loading section */
+.loading-wrapper {
+  text-align: center;
+  padding: 30px 0;
+}
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 30px 0;
+  font-size: 0.95rem;
+}
+
+/* Table style */
+.custom-table thead th {
+  background: #f8f9fc;
+  font-weight: 600;
+  color: #4e5d6c;
+}
+
+.custom-table tbody tr:hover {
+  background: #f1f5ff; /* sedikit highlight */
+  transition: 0.2s;
+}
+
+/* Link detail */
+.detail-link {
+  font-size: 0.85rem;
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.detail-link:hover {
+  text-decoration: underline;
+}
+
+/* WRAPPER */
+.peminjaman-container {
+  margin-top: 20px;
+}
+
+.title {
+  font-weight: 700;
+  color: #1d4ed8;
+  margin-bottom: 20px;
+}
+
+/* CARD */
+.card-wrapper {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* TABEL */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+
+.custom-table thead tr {
+  background: #f3f4f6;
+}
+
+.custom-table th {
+  padding: 12px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.custom-table td {
+  padding: 16px 12px;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Foto buku + detail */
+.book-info {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.book-cover {
+  width: 55px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.book-title {
+  font-weight: 600;
+  color: #111827;
+}
+
+.book-code {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.detail-link {
+  font-size: 13px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.detail-link:hover {
+  text-decoration: underline;
+}
+
+/* STATUS BADGE */
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* Warna status */
+.status-approved {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status-pending {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.status-returned {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-rejected,
+.status-late {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-default {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+/* Empty State */
+.empty-state {
+  padding: 30px;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* Loading */
+.loading-wrapper {
+  text-align: center;
+  padding: 30px;
+}
+
+/* SECTION TITLE - Selaras Landing Page */
+.section-title {
+  font-weight: 700;
+  color: #0d6efd;
+  position: relative;
+}
+.section-title::after {
+  content: "";
+  width: 70px;
+  height: 3px;
+  background: #0d6efd;
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  border-radius: 10px;
+}
+
+/* CARD FILTER */
+.filter-card {
+  border: none !important;
+  border-radius: 18px;
+  padding: 20px;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(13, 110, 253, 0.12);
+}
+
+/* INPUT STYLING */
+.filter-card .form-control,
+.filter-card .form-select {
+  border-radius: 10px;
+  border: 1px solid #d4d4d4;
+  padding: 10px;
+}
+
+/* BUTTON STYLING */
+.btn-modern {
+  border-radius: 10px !important;
+  padding: 9px 14px !important;
+  font-weight: 600 !important;
+}
+
+/* TABLE STYLE */
+.custom-table {
+  border-radius: 18px;
+  overflow: hidden;
+  border: none;
+}
+
+.custom-table thead {
+  background: #0d6efd;
+  color: white;
+}
+
+.custom-table th {
+  font-weight: 600;
+  border: none;
+}
+
+.custom-table td {
+  background: white;
+  vertical-align: middle;
+  border-bottom: 1px solid #e9e9e9;
+}
+
+.custom-table tbody tr:hover {
+  background: rgba(13, 110, 253, 0.07);
+}
+
+/* BADGE STATUS MODERN */
+.status-badge {
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  border-radius: 20px;
+  font-weight: 600;
+  color: white;
+  text-transform: capitalize;
+}
+
+.status-pending { background: #f0ad4e; }
+.status-approved { background: #0d6efd; }
+.status-returned { background: #198754; }
+.status-rejected { background: #dc3545; }
+.status-terlambat { background: #b21f1f; }
+
+/* ACTION BUTTONS */
+.action-btn {
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+}
+
+/* SMALL CHIP DISPLAY */
+.chip {
+  background: #eaf1ff;
+  color: #0d6efd;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+.book-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.book-thumb {
+  width: 55px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+.book-title {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.book-none {
+  font-size: 14px;
+  color: #888;
+}
+
+
+/* ================================
+   RESPONSIVE TABEL PEMINJAMAN
+================================ */
+
+/* Ukuran standar desktop: tetap tabel */
+
+@media (max-width: 768px) {
+  /* Membuat card style */
+  .custom-table thead {
+    display: none !important;
+  }
+
+  .custom-table tbody tr {
+    display: block;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 12px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  }
+
+  .custom-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 4px;
+    border: none !important;
+  }
+
+  /* Label otomatis */
+  .custom-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #444;
+  }
+
+  /* Buku layout */
+  .book-cell {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .book-thumb {
+    width: 55px !important;
+    height: 75px !important;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  /* Action buttons menjadi stack */
+  .action-btn {
+    width: 100%;
+    margin-bottom: 6px;
+  }
+
+  td.text-center {
+    flex-direction: column;
+    display: flex;
+  }
+}
+
+/* Perbaikan tampilan gambar buku desktop+mobile */
+.book-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.book-thumb {
+  width: 60px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}

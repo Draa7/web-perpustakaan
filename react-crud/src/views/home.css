@@ -1,0 +1,133 @@
+.wave-divider {
+  margin-top: -2px;
+  line-height: 0;
+}
+
+.wave-divider svg {
+  display: block;
+  width: 100%;
+  height: 80px;
+}
+
+/* ===================== GLOBAL STYLE ===================== */
+.page-title {
+  font-weight: 700;
+  color: #0d6efd;
+  border-left: 6px solid #0d6efd;
+  padding-left: 12px;
+}
+
+/* ===================== DASHBOARD CARDS ===================== */
+.dashboard-card {
+  background: linear-gradient(135deg, #0d6efd 0%, #ffffff 100%);
+  color: #0d6efd;
+  border: none;
+  border-radius: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(13, 110, 253, 0.3);
+}
+
+.dashboard-card .card-number {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #0a58ca;
+}
+
+.dashboard-card .card-title {
+  font-size: 0.9rem;
+}
+
+/* ===================== SECTION TITLE ===================== */
+.section-title {
+  font-weight: 700;
+  color: #0d6efd;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 70px;
+  height: 3px;
+  background: #0d6efd;
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  border-radius: 10px;
+}
+
+/* ===================== TABLE STYLE ===================== */
+.custom-card {
+  border-radius: 18px;
+  border: none;
+}
+
+.custom-table thead tr {
+  background: #0d6efd;
+  color: white;
+}
+
+.custom-table th {
+  font-weight: 600;
+}
+
+.custom-table tr {
+  transition: background 0.15s ease;
+}
+
+.custom-table tbody tr:hover {
+  background: rgba(13, 110, 253, 0.06);
+}
+
+/* ===================== BOOK IMAGE ===================== */
+.book-cover {
+  width: 45px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e2e2e2;
+}
+
+/* ===================== STATUS BADGE ===================== */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  color: white;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: #f0ad4e;
+}
+
+.status-approved {
+  background: #198754;
+}
+
+.status-rejected {
+  background: #dc3545;
+}
+
+/* ===================== LOADING ===================== */
+.loading-wrapper {
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* ===================== EMPTY STATE ===================== */
+.empty-state {
+  padding: 30px;
+  background: #f5f8ff;
+  border-radius: 16px;
+  font-size: 1.1rem;
+}
+
+/* ===================== CARD CONTENT ===================== */
+.card.custom-card {
+  border-radius: 20px;
+}
